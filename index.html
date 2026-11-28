@@ -5,18 +5,36 @@
   <meta name="theme-color" content="#f5f3ec">
   <meta name="description" content="Два маршрута по Омску: пешком по историческому центру и на велосипеде по спортивным площадкам.">
   <title>Омск, шаг за шагом — маршрут по городу</title>
-  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="style.css?v=2026-11-gallery">
+  <link rel="stylesheet" href="assets/leaflet.css"><link rel="stylesheet" href="style.css?v=2026-11-header">
   <script defer src="assets/leaflet.js"></script><script defer src="assets/qrcode.js"></script><script defer src="config.js"></script><script defer src="app.js?v=2026-11-gallery"></script>
 </head>
 <body>
 <header class="header">
-  <a class="brand" href="./" aria-label="В начало"><span class="brand-icon">о<span>м</span></span><span>ОМСК <span class="brand-light">/ ПРОГУЛКИ</span></span></a>
+  <a class="brand" href="./" aria-label="Омск, прогулки — на главную">
+    <span class="brand-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 7 5-2 4 1.5M3 7v12l5-2 6 2 7-2V9m-13 8V5m6 14v-3"/>
+        <path d="M20.5 7.5c0 2.5-4 6-4 6s-4-3.5-4-6a4 4 0 1 1 8 0Z"/>
+        <circle cx="16.5" cy="7.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <span>ОМСК <span class="brand-light">/ ПРОГУЛКИ</span></span>
+  </a>
   <span class="header-note">ГОРОД НА СЛИЯНИИ ДВУХ РЕК</span>
-  <button class="share-button" id="share">↗ <span>Поделиться маршрутом</span></button>
+  <div class="header-actions">
+    <details class="contacts">
+      <summary>Связаться со мной</summary>
+      <ul class="contact-links">
+        <li><a href="https://vk.ru/grasss9" target="_blank" rel="noopener">ВКонтакте</a></li>
+        <li><a href="https://t.me/Grawssss" target="_blank" rel="noopener">Telegram <span>@Grawssss</span></a></li>
+      </ul>
+    </details>
+    <button class="share-button" id="share" aria-label="Поделиться маршрутом">↗ <span>Поделиться маршрутом</span></button>
+  </div>
 </header>
 <main class="layout">
   <aside class="sidebar">
-    <div class="intro"><div class="eyebrow"><span class="dot"></span> СИБИРЬ · ОМСК</div><h1>Омск,<br> шаг за шагом<span class="orange">.</span></h1><p id="route-intro">Исторический центр на правом берегу Иртыша.</p></div>
+    <div class="intro"><div class="eyebrow"><span class="dot"></span> СИБИРЬ · ОМСК</div><h1>Омск,<br> шаг за шагом</h1><p id="route-intro">Исторический центр на правом берегу Иртыша.</p></div>
     <div class="mode-switch" role="group" aria-label="Способ передвижения"><button id="walking" class="active" aria-pressed="true">🚶 Пешком</button><button id="cycling" aria-pressed="false">🚲 На велосипеде</button></div>
     <div class="stats"><div><strong id="distance">—</strong><span>длина маршрута</span></div><div><strong id="duration">—</strong><span>в пути, без остановок</span></div><div><strong id="stop-count">—</strong><span>мест</span></div></div>
     <div class="section-heading"><span>ВАШ МАРШРУТ</span><span id="stop-range"></span></div>
