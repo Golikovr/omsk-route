@@ -147,7 +147,7 @@ function initOsm(){
 }
 async function init(){
  try {
-  const response = await fetch('places.json?v=2026-11-gallery');
+  const response = await fetch('places.json?v=2026-11-29-photos');
   if (!response.ok) throw new Error('Unable to load stops');
   routes = await response.json();
  } catch {

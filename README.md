@@ -17,22 +17,22 @@
 ### Пеший маршрут
 
 - Успенский собор — [Юлия Майстренко / Om1](https://www.om1.ru/news/society/426573-v_omske_s_razmakhom_otmetjat_vosstanovlenie_uspenskogo_sobora/). Публикация: 14 июля 2026.
-- Сквер Дзержинского — [Татьяна Попова / «Вечерний Омск»](https://omskgazzeta.ru/all-news/v-skvere-dzerzhinskogo-v-omske-ukrashajut-fontan/amp/). Публикация: ноябрь 2026.
-- Любинский проспект — [ГТРК «Иртыш»](https://vesti-omsk.ru/video/omsk-vstretil-maj-bolshoj-kulturnoj-programmoj-na-lyubinskom/). Репортаж: 2 мая 2026.
+- Сквер Дзержинского — [Андрей Кудрявцев](https://pikabu.ru/story/omsk_skver_im_dzerzhinskogo_14397827). Публикация · 6 октября 2026.
+- Любинский проспект — [«Омск-информ»](https://omskinform.ru/news/219354). Публикация · 2026.
 - Тарские ворота — [БК55](https://m.bk55.ru/news/article/256363/). Публикация: 16 мая 2026.
-- Омская крепость — [Светлана Бронникова / «Новый Омск»](https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/). Фоторепортаж: 29 августа 2026.
+- Омская крепость — [Администрация города Омска](https://admomsk.gosuslugi.ru/deyatelnost/napravleniya-deyatelnosti/kultura/muzei/omskaya-krepost/). Архивное фото · дата съёмки не указана.
 - Иртышская набережная — [Светлана Бронникова / «Новый Омск»](https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/). Фоторепортаж: 29 августа 2026.
 
 ### Велосипедный маршрут
 
 - G-Drive Арена — [ABD architects](https://www.abd-architects.ru/news/ekskursiya-po-g-drive-arene-v-omske). Фоторепортаж: 2026.
-- Сибирский нефтяник — [Владимир Казионов / «Вечерний Омск»](https://omskgazzeta.ru/rubrika/sport/streljali-gonjali-metali-v-omske-proshel-sportivnyj-festival-sostjazanija-hrabryh-na-kubok-mjera-goroda/). Фоторепортаж: 14 марта 2026.
-- Хоккейная академия «Авангард» — [Хоккейная академия «Авангард»](https://academy.hawk.ru/). Публикация академии: май 2026.
-- Омский велотрек — [Пресс-служба губернатора и правительства Омской области / «Омскрегион»](https://omskregion.info/news/171538-vitaliy_xotsenko_anonsiroval_provedenie_v_omske_sp/). Публикация: 10 июля 2026.
+- Сибирский нефтяник — [ОмГТУ · «Творчество молодых»](https://www.omgtu.ru/general_information/faculties/faculty_of_liberal_education/department_of_design_and_technology_media_industry_quot/TM2018.pdf#page=39). Архивное фото · публикация 2018.
+- Хоккейная академия «Авангард» — [Хоккейная академия «Авангард»](https://academy.hawk.ru/wp-content/uploads/2023/07/img_97891-1024x697.jpg). Архивное фото · публикация 2023.
+- Омский велотрек — [«Быстрый центр»](https://handballfast.com/news/80304-kubok-gubernatora-startoval-pod-whatsapp-sprinty-maculskogo-boevaia-nicia-i). Фоторепортаж · 9 августа 2024.
 - G-Energy Арена — СКК им. Блинова — [NGS55.RU](https://ngs55.ru/text/gorod/2026/08/23/76603286/). Фоторепортаж: 23 августа 2026.
-- Красная Звезда — [ФК «Тюмень»](https://www.fc-tyumen.ru/press-center/news/irtysh-omsk-tyumen-1-2). Матч: 10 октября 2026.
+- Красная Звезда — [Пресс-служба Росгвардии](https://www.rosguard.gov.ru/news/article/rosgvardiya-obespechila-pravoporyadok-na-futbolnom-derbi-tomska-i-novosibirska-v-ramkax-kubka-rossii). Публикация · 13 августа 2026.
 
-Для карточек использованы материалы 2026 года. Если дата съёмки в источнике не указана, приведена дата материала.
+В галереях есть репортажные и архивные снимки. Под каждым кадром указаны источник и доступные сведения о дате.
 
 ## Файлы
 

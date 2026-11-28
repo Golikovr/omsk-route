@@ -32,7 +32,7 @@
       ]
     },
     {
-      "photo": "fountain",
+      "photo": "dzerzhinsky-park-path",
       "name": "Сквер Дзержинского",
       "category": "Сквер и фонтан",
       "address": "Сквер напротив мэрии",
@@ -40,30 +40,31 @@
         54.9893776,
         73.3736708
       ],
-      "description": "Зелёный сквер в центре Омска с фонтаном и аллеями. На снимке — подготовка зимней подсветки в ноябре 2026 года.",
-      "source": "https://omskgazzeta.ru/all-news/v-skvere-dzerzhinskogo-v-omske-ukrashajut-fontan/amp/",
-      "credit": "Татьяна Попова / «Вечерний Омск»",
-      "date": "Публикация: ноябрь 2026",
+      "description": "Сквер с аллеями, деревьями и фонтаном напротив мэрии. Осенью здесь желтеют кроны, а в ноябре 2026 года на фонтане включили праздничную подсветку.",
+      "source": "https://pikabu.ru/story/omsk_skver_im_dzerzhinskogo_14397827",
+      "credit": "Андрей Кудрявцев",
+      "date": "Публикация · 6 октября 2026",
       "subtitle": "Сквер и фонтан",
       "gallery": [
+        {
+          "photo": "dzerzhinsky-park-green",
+          "caption": "Деревья и газон в сквере Дзержинского",
+          "source": "https://gorod55.ru/news/2026-09-02/seroe-nebo-i-opavshie-listya-fotoreportazh-s-omskih-ulits-v-pervyy-osenniy-den-5672811",
+          "credit": "Анастасия Вайц / Город55",
+          "date": "Съёмка · 1 сентября 2026"
+        },
         {
           "photo": "fountain-gallery-2",
           "caption": "Фонтан в сквере со стороны улицы в вечерней подсветке",
           "source": "https://newsomsk.ru/news/165494-gorod_zajigaet_ogni_kak_omsk_ukrashayut_k_novomu_g/",
           "credit": "«Новый Омск»",
           "date": "Фоторепортаж · 10 ноября 2026"
-        },
-        {
-          "photo": "fountain-gallery-3",
-          "caption": "Подсветка фонтана крупным планом",
-          "source": "https://vesti-omsk.ru/video/omsk-nachal-oblachatsya-v-novogodnee-ubranstvo-v-skvere-dzerzhinskogo-zasiyal-fontan/",
-          "credit": "ГТРК «Иртыш»",
-          "date": "Кадр из репортажа · 6 ноября 2026"
         }
-      ]
+      ],
+      "caption": "Осенняя аллея в сквере Дзержинского"
     },
     {
-      "photo": "lyubinsky-2026",
+      "photo": "lyubinsky-street-panorama",
       "name": "Любинский проспект",
       "category": "Историческая улица",
       "address": "Улица Ленина, у скульптуры Степаныча",
@@ -72,26 +73,27 @@
         73.3744053
       ],
       "description": "На этом участке улицы Ленина сохранился ансамбль купеческого Омска. Здесь можно увидеть Любочку на скамейке и Степаныча, выглядывающего из люка. Весной 2026 года здесь снова открылся сезон «Пешеходного Любинского».",
-      "source": "https://vesti-omsk.ru/video/omsk-vstretil-maj-bolshoj-kulturnoj-programmoj-na-lyubinskom/",
-      "credit": "ГТРК «Иртыш»",
-      "date": "Репортаж: 2 мая 2026",
+      "source": "https://omskinform.ru/news/219354",
+      "credit": "«Омск-информ»",
+      "date": "Публикация · 2026",
       "subtitle": "Историческая улица",
       "gallery": [
         {
-          "photo": "lyubinsky-2026-gallery-2",
-          "caption": "Вид на Любинский проспект в вечер открытия сезона",
-          "source": "https://ngs55.ru/text/gorod/2026/04/25/76386860/",
-          "credit": "Евгений Софийчук / NGS55.RU",
-          "date": "Съёмка · 24 апреля 2026"
+          "photo": "lyubinsky-street-facades",
+          "caption": "Исторические фасады на углу улиц Ленина и Партизанской",
+          "source": "https://superomsk.ru/news/165476-omichi_otprazdnovali_yubiley_blagoustroystva_lyubi/",
+          "credit": "Пресс-служба «Газпром нефти» / «СуперОмск»",
+          "date": "Публикация · 7 сентября 2026"
         },
         {
-          "photo": "lyubinsky-2026-gallery-3",
-          "caption": "Люди на улице Ленина во время «Пешеходного Любинского»",
-          "source": "https://ngs55.ru/text/gorod/2026/04/25/76386860/",
-          "credit": "Евгений Софийчук / NGS55.RU",
-          "date": "Съёмка · 24 апреля 2026"
+          "photo": "lyubinsky-street-evening",
+          "caption": "Улица Ленина вечером в конце пешеходного сезона",
+          "source": "https://ngs55.ru/text/entertainment/2026/09/27/76664813/",
+          "credit": "Кирилл Башинский / NGS55.RU",
+          "date": "Съёмка · 26 сентября 2026"
         }
-      ]
+      ],
+      "caption": "Панорама Любинского проспекта и исторических фасадов"
     },
     {
       "photo": "tarskie-2026",
@@ -116,16 +118,16 @@
           "date": "Публикация · ноябрь 2026"
         },
         {
-          "photo": "tarskie-2026-gallery-3",
-          "caption": "Тарские ворота с ограждением во время ремонта",
-          "source": "https://omskinform.ru/news/223550",
-          "credit": "«Омск-информ»",
-          "date": "Публикация · июль 2026"
+          "photo": "tarskie-gate-lit",
+          "caption": "Тарские ворота в вечерней подсветке",
+          "source": "https://vomske.ru/news/33879-vitaliy_khotsenko_tsentr_omska_preobrajaetsya/",
+          "credit": "Канал «Хоценко о важном» / «ВОмске»",
+          "date": "Публикация · 18 июля 2026"
         }
       ]
     },
     {
-      "photo": "fortress-2026",
+      "photo": "fortress-tobolsk-gate",
       "name": "Омская крепость",
       "category": "Исторический комплекс",
       "address": "Партизанская улица",
@@ -133,27 +135,28 @@
         54.9856893,
         73.362869
       ],
-      "description": "Исторический комплекс второй Омской крепости у слияния Оми и Иртыша. Здесь сохранились исторические постройки и Тобольские ворота. На снимке — общественное пространство у крепости после открытия в августе 2026 года.",
-      "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
-      "credit": "Светлана Бронникова / «Новый Омск»",
-      "date": "Фоторепортаж: 29 августа 2026",
+      "description": "Исторический комплекс второй Омской крепости у слияния Оми и Иртыша. Здесь можно увидеть крепостные ворота и исторические постройки. В августе 2026 года рядом с крепостью открыли новое общественное пространство.",
+      "source": "https://admomsk.gosuslugi.ru/deyatelnost/napravleniya-deyatelnosti/kultura/muzei/omskaya-krepost/",
+      "credit": "Администрация города Омска",
+      "date": "Архивное фото · дата съёмки не указана",
       "subtitle": "Исторический комплекс",
       "gallery": [
         {
-          "photo": "fortress-2026-gallery-2",
-          "caption": "Исторические здания и площадка крепости в День Победы",
-          "source": "https://ngs55.ru/text/culture/2026/05/09/76412989/",
-          "credit": "Евгений Софийчук / NGS55.RU",
-          "date": "Фоторепортаж · 9 мая 2026"
+          "photo": "fortress-omsk-gate",
+          "caption": "Омские ворота после ремонта",
+          "source": "https://vomske.ru/news/33879-vitaliy_khotsenko_tsentr_omska_preobrajaetsya/",
+          "credit": "Канал «Хоценко о важном» / «ВОмске»",
+          "date": "Публикация · 18 июля 2026"
         },
         {
-          "photo": "fortress-2026-gallery-3",
-          "caption": "Обновлённая площадка у Омской крепости",
-          "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
-          "credit": "Светлана Бронникова / «Новый Омск»",
-          "date": "Фоторепортаж: 29 августа 2026"
+          "photo": "fortress-arcade",
+          "caption": "Здание с аркадой во дворе Омской крепости",
+          "source": "https://geocaching.su/cache/16129",
+          "credit": "Фотоальбом «Омская крепость» / Геокэшинг",
+          "date": "Архивное фото · дата съёмки не указана"
         }
-      ]
+      ],
+      "caption": "Тобольские ворота и колонна с двуглавым орлом"
     },
     {
       "photo": "embankment",
@@ -171,11 +174,11 @@
       "subtitle": "Прогулка у реки",
       "gallery": [
         {
-          "photo": "embankment-gallery-2",
-          "caption": "Зона фонтана на обновлённой набережной",
-          "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
-          "credit": "Светлана Бронникова / «Новый Омск»",
-          "date": "Фоторепортаж: 29 августа 2026"
+          "photo": "embankment-fountain-show",
+          "caption": "Вечернее открытие набережной у Омской крепости",
+          "source": "https://omsk.aif.ru/society/poyavilis-neveroyatnye-snimki-otkrytiya-novogo-fontana-i-naberezhnoy-v-omske",
+          "credit": "Владимир Казионов / «АиФ Омск»",
+          "date": "Съёмка · 28 августа 2026"
         },
         {
           "photo": "embankment-gallery-3",
@@ -220,7 +223,7 @@
       ]
     },
     {
-      "photo": "oil-2026",
+      "photo": "oil-neftyanik-facade",
       "name": "Сибирский нефтяник",
       "category": "Лёгкая атлетика и футбол · правый берег",
       "address": "Проспект Мира, 13Б, легкоатлетический манеж",
@@ -229,9 +232,9 @@
         73.2857088
       ],
       "description": "Спортивная школа и стадион в Нефтяниках. На базе комплекса в марте 2026 года прошёл спортивный фестиваль «Состязания храбрых».",
-      "source": "https://omskgazzeta.ru/rubrika/sport/streljali-gonjali-metali-v-omske-proshel-sportivnyj-festival-sostjazanija-hrabryh-na-kubok-mjera-goroda/",
-      "credit": "Владимир Казионов / «Вечерний Омск»",
-      "date": "Фоторепортаж: 14 марта 2026",
+      "source": "https://www.omgtu.ru/general_information/faculties/faculty_of_liberal_education/department_of_design_and_technology_media_industry_quot/TM2018.pdf#page=39",
+      "credit": "ОмГТУ · «Творчество молодых»",
+      "date": "Архивное фото · публикация 2018",
       "subtitle": "Лёгкая атлетика и футбол · правый берег",
       "gallery": [
         {
@@ -248,10 +251,11 @@
           "credit": "Владимир Казионов / «Вечерний Омск»",
           "date": "Фоторепортаж: 14 марта 2026"
         }
-      ]
+      ],
+      "caption": "Здание спорткомплекса «Сибирский нефтяник»"
     },
     {
-      "photo": "academy-2026",
+      "photo": "academy-avangard-facade",
       "name": "Хоккейная академия «Авангард»",
       "category": "Хоккей · правый берег",
       "address": "Проспект Мира, 1Б",
@@ -260,9 +264,9 @@
         73.3062198
       ],
       "description": "Ледовый комплекс для подготовки юных хоккеистов. Команда академии до 18 лет выиграла первенство России в сезоне 2025/26.",
-      "source": "https://academy.hawk.ru/",
+      "source": "https://academy.hawk.ru/wp-content/uploads/2023/07/img_97891-1024x697.jpg",
       "credit": "Хоккейная академия «Авангард»",
-      "date": "Публикация академии: май 2026",
+      "date": "Архивное фото · публикация 2023",
       "subtitle": "Хоккей · правый берег",
       "gallery": [
         {
@@ -279,10 +283,11 @@
           "credit": "Хоккейная академия «Авангард»",
           "date": "Публикация академии · 2026"
         }
-      ]
+      ],
+      "caption": "Главный вход хоккейной академии «Авангард»"
     },
     {
-      "photo": "velodrome-2026",
+      "photo": "omsk-velodrome-facade",
       "name": "Омский велотрек",
       "category": "Трековый велоспорт · правый берег",
       "address": "Улица Вавилова, 45, корпус 1",
@@ -291,9 +296,9 @@
         73.3605712
       ],
       "description": "Крытая арена с полотном олимпийского стандарта. В сентябре 2026 года здесь прошёл десятый международный Гран-при Омска по трековому велоспорту.",
-      "source": "https://omskregion.info/news/171538-vitaliy_xotsenko_anonsiroval_provedenie_v_omske_sp/",
-      "credit": "Пресс-служба губернатора и правительства Омской области / «Омскрегион»",
-      "date": "Публикация: 10 июля 2026",
+      "source": "https://handballfast.com/news/80304-kubok-gubernatora-startoval-pod-whatsapp-sprinty-maculskogo-boevaia-nicia-i",
+      "credit": "«Быстрый центр»",
+      "date": "Фоторепортаж · 9 августа 2024",
       "subtitle": "Трековый велоспорт · правый берег",
       "gallery": [
         {
@@ -310,7 +315,8 @@
           "credit": "Пресс-служба губернатора и правительства Омской области / «Омскрегион»",
           "date": "Публикация: 10 июля 2026"
         }
-      ]
+      ],
+      "caption": "Главный вход Омского велотрека"
     },
     {
       "photo": "blinov-2026",
@@ -328,23 +334,23 @@
       "subtitle": "Хоккей и волейбол · правый берег",
       "gallery": [
         {
-          "photo": "blinov-2026-gallery-2",
-          "caption": "СКК имени Блинова со стороны цветников",
-          "source": "https://ngs55.ru/text/gorod/2026/08/23/76603286/",
-          "credit": "NGS55.RU",
-          "date": "Фоторепортаж: 23 августа 2026"
+          "photo": "blinov-rink-and-stands",
+          "caption": "Лёд и трибуны обновлённой арены СКК имени Блинова",
+          "source": "https://ngs55.ru/text/sport/2026/03/27/76334868/",
+          "credit": "Евгений Софийчук / NGS55.RU",
+          "date": "Фоторепортаж · 27 марта 2026"
         },
         {
-          "photo": "blinov-2026-gallery-3",
-          "caption": "Фасад комплекса со стороны площади",
-          "source": "https://ngs55.ru/text/gorod/2026/08/23/76603286/",
-          "credit": "NGS55.RU",
-          "date": "Фоторепортаж: 23 августа 2026"
+          "photo": "blinov-foyer-mural",
+          "caption": "Фойе СКК имени Блинова с хоккейной росписью",
+          "source": "https://ngs55.ru/text/sport/2026/03/27/76334868/",
+          "credit": "Евгений Софийчук / NGS55.RU",
+          "date": "Фоторепортаж · 27 марта 2026"
         }
       ]
     },
     {
-      "photo": "redstar-2026",
+      "photo": "redstar-main-entrance",
       "name": "Красная Звезда",
       "category": "Футбол · правый берег",
       "address": "Улица Масленникова, 142",
@@ -353,26 +359,27 @@
         73.4269001
       ],
       "description": "На стадионе и в манеже комплекса проходит омский футбол. В октябре 2026 года местный «Иртыш» принимал здесь «Тюмень» в матче Второй лиги.",
-      "source": "https://www.fc-tyumen.ru/press-center/news/irtysh-omsk-tyumen-1-2",
-      "credit": "ФК «Тюмень»",
-      "date": "Матч: 10 октября 2026",
+      "source": "https://www.rosguard.gov.ru/news/article/rosgvardiya-obespechila-pravoporyadok-na-futbolnom-derbi-tomska-i-novosibirska-v-ramkax-kubka-rossii",
+      "credit": "Пресс-служба Росгвардии",
+      "date": "Публикация · 13 августа 2026",
       "subtitle": "Футбол · правый берег",
       "gallery": [
         {
-          "photo": "redstar-2026-gallery-2",
-          "caption": "Игровой эпизод в манеже «Красная Звезда»",
-          "source": "https://fcsib.ru/media/news/vazhnye-tri-ochka-v-omske/",
-          "credit": "ФК «Сибирь»",
-          "date": "Матч · 4 апреля 2026"
+          "photo": "redstar-indoor-pitch",
+          "caption": "Футбольное поле и трибуны крытого манежа",
+          "source": "https://omskgazzeta.ru/all-news/futbolnoe-pole-na-krasnoj-zvezde-poluchilo-sertifikat-rossijskogo-futbolnogo-sojuza/",
+          "credit": "Минспорт Омской области / «Вечерний Омск»",
+          "date": "Архивное фото · 1 октября 2024"
         },
         {
-          "photo": "redstar-2026-gallery-3",
-          "caption": "Игроки «Сибири» на матче с «Иртышом» в Омске",
+          "photo": "redstar-match-celebration",
+          "caption": "Игроки «Сибири» во время матча с «Иртышом» в омском манеже",
           "source": "https://fcsib.ru/upload/iblock/538/3ig7wni28q4pql5bp1lhqc2omojy3gqz.pdf#page=9",
           "credit": "ФК «Сибирь»",
           "date": "Матч · 4 апреля 2026"
         }
-      ]
+      ],
+      "caption": "Главный вход спортивного комплекса «Красная Звезда»"
     }
   ]
 }
