@@ -13,7 +13,23 @@
       "source": "https://www.om1.ru/news/society/426573-v_omske_s_razmakhom_otmetjat_vosstanovlenie_uspenskogo_sobora/",
       "credit": "Юлия Майстренко / Om1",
       "date": "Публикация: 14 июля 2026",
-      "subtitle": "Архитектура"
+      "subtitle": "Архитектура",
+      "gallery": [
+        {
+          "photo": "cathedral-gallery-2",
+          "caption": "Купола Успенского собора сквозь ветви",
+          "source": "https://omsk-eparhiya.ru/news/vsenoshhnoe-bdenie-s-chinom-pogrebeniya-bozhiej-materi/",
+          "credit": "Пресс-служба Омской епархии",
+          "date": "Съёмка · 30 августа 2026"
+        },
+        {
+          "photo": "cathedral-gallery-3",
+          "caption": "Иконостас Успенского собора во время богослужения",
+          "source": "https://omsk-eparhiya.ru/news/vsenoshhnoe-bdenie-s-chinom-pogrebeniya-bozhiej-materi/",
+          "credit": "Пресс-служба Омской епархии",
+          "date": "Съёмка · 30 августа 2026"
+        }
+      ]
     },
     {
       "photo": "fountain",
@@ -28,7 +44,23 @@
       "source": "https://omskgazzeta.ru/all-news/v-skvere-dzerzhinskogo-v-omske-ukrashajut-fontan/amp/",
       "credit": "Татьяна Попова / «Вечерний Омск»",
       "date": "Публикация: ноябрь 2026",
-      "subtitle": "Сквер и фонтан"
+      "subtitle": "Сквер и фонтан",
+      "gallery": [
+        {
+          "photo": "fountain-gallery-2",
+          "caption": "Фонтан в сквере со стороны улицы в вечерней подсветке",
+          "source": "https://newsomsk.ru/news/165494-gorod_zajigaet_ogni_kak_omsk_ukrashayut_k_novomu_g/",
+          "credit": "«Новый Омск»",
+          "date": "Фоторепортаж · 10 ноября 2026"
+        },
+        {
+          "photo": "fountain-gallery-3",
+          "caption": "Подсветка фонтана крупным планом",
+          "source": "https://vesti-omsk.ru/video/omsk-nachal-oblachatsya-v-novogodnee-ubranstvo-v-skvere-dzerzhinskogo-zasiyal-fontan/",
+          "credit": "ГТРК «Иртыш»",
+          "date": "Кадр из репортажа · 6 ноября 2026"
+        }
+      ]
     },
     {
       "photo": "lyubinsky-2026",
@@ -43,7 +75,23 @@
       "source": "https://vesti-omsk.ru/video/omsk-vstretil-maj-bolshoj-kulturnoj-programmoj-na-lyubinskom/",
       "credit": "ГТРК «Иртыш»",
       "date": "Репортаж: 2 мая 2026",
-      "subtitle": "Историческая улица"
+      "subtitle": "Историческая улица",
+      "gallery": [
+        {
+          "photo": "lyubinsky-2026-gallery-2",
+          "caption": "Вид на Любинский проспект в вечер открытия сезона",
+          "source": "https://ngs55.ru/text/gorod/2026/04/25/76386860/",
+          "credit": "Евгений Софийчук / NGS55.RU",
+          "date": "Съёмка · 24 апреля 2026"
+        },
+        {
+          "photo": "lyubinsky-2026-gallery-3",
+          "caption": "Люди на улице Ленина во время «Пешеходного Любинского»",
+          "source": "https://ngs55.ru/text/gorod/2026/04/25/76386860/",
+          "credit": "Евгений Софийчук / NGS55.RU",
+          "date": "Съёмка · 24 апреля 2026"
+        }
+      ]
     },
     {
       "photo": "tarskie-2026",
@@ -58,7 +106,23 @@
       "source": "https://m.bk55.ru/news/article/256363/",
       "credit": "БК55",
       "date": "Публикация: 16 мая 2026",
-      "subtitle": "История города"
+      "subtitle": "История города",
+      "gallery": [
+        {
+          "photo": "tarskie-2026-gallery-2",
+          "caption": "Боковой вид на Тарские ворота",
+          "source": "https://omskinform.ru/news/229809",
+          "credit": "«Омск-информ»",
+          "date": "Публикация · ноябрь 2026"
+        },
+        {
+          "photo": "tarskie-2026-gallery-3",
+          "caption": "Тарские ворота с ограждением во время ремонта",
+          "source": "https://omskinform.ru/news/223550",
+          "credit": "«Омск-информ»",
+          "date": "Публикация · июль 2026"
+        }
+      ]
     },
     {
       "photo": "fortress-2026",
@@ -73,7 +137,23 @@
       "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
       "credit": "Светлана Бронникова / «Новый Омск»",
       "date": "Фоторепортаж: 29 августа 2026",
-      "subtitle": "Исторический комплекс"
+      "subtitle": "Исторический комплекс",
+      "gallery": [
+        {
+          "photo": "fortress-2026-gallery-2",
+          "caption": "Исторические здания и площадка крепости в День Победы",
+          "source": "https://ngs55.ru/text/culture/2026/05/09/76412989/",
+          "credit": "Евгений Софийчук / NGS55.RU",
+          "date": "Фоторепортаж · 9 мая 2026"
+        },
+        {
+          "photo": "fortress-2026-gallery-3",
+          "caption": "Обновлённая площадка у Омской крепости",
+          "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
+          "credit": "Светлана Бронникова / «Новый Омск»",
+          "date": "Фоторепортаж: 29 августа 2026"
+        }
+      ]
     },
     {
       "photo": "embankment",
@@ -88,25 +168,26 @@
       "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
       "credit": "Светлана Бронникова / «Новый Омск»",
       "date": "Фоторепортаж: 29 августа 2026",
-      "subtitle": "Прогулка у реки"
+      "subtitle": "Прогулка у реки",
+      "gallery": [
+        {
+          "photo": "embankment-gallery-2",
+          "caption": "Зона фонтана на обновлённой набережной",
+          "source": "https://newsomsk.ru/news/163431-kak_preobrazilas_naberejnaya_irtsha_fotoprogulka_p/",
+          "credit": "Светлана Бронникова / «Новый Омск»",
+          "date": "Фоторепортаж: 29 августа 2026"
+        },
+        {
+          "photo": "embankment-gallery-3",
+          "caption": "Дорожки набережной вечером в день открытия",
+          "source": "https://ngs55.ru/text/entertainment/2026/08/28/76613936/",
+          "credit": "Евгений Софийчук / NGS55.RU",
+          "date": "Фоторепортаж · 28 августа 2026"
+        }
+      ]
     }
   ],
   "cycling": [
-    {
-      "photo": "academy-2026",
-      "name": "Хоккейная академия «Авангард»",
-      "category": "Хоккей · левый берег",
-      "address": "Улица Крупской, 25",
-      "coords": [
-        55.0189431,
-        73.3062198
-      ],
-      "description": "Ледовый комплекс для подготовки юных хоккеистов. Команда академии до 18 лет выиграла первенство России в сезоне 2025/26.",
-      "source": "https://academy.hawk.ru/",
-      "credit": "Хоккейная академия «Авангард»",
-      "date": "Публикация академии: май 2026",
-      "subtitle": "Хоккей · левый берег"
-    },
     {
       "photo": "arena-2026",
       "name": "G-Drive Арена",
@@ -120,7 +201,23 @@
       "source": "https://www.abd-architects.ru/news/ekskursiya-po-g-drive-arene-v-omske",
       "credit": "ABD architects",
       "date": "Фоторепортаж: 2026",
-      "subtitle": "Хоккей и фигурное катание · левый берег"
+      "subtitle": "Хоккей и фигурное катание · левый берег",
+      "gallery": [
+        {
+          "photo": "arena-2026-gallery-2",
+          "caption": "Лёд и трибуны G-Drive Арены",
+          "source": "https://www.abd-architects.ru/news/ekskursiya-po-g-drive-arene-v-omske",
+          "credit": "ABD architects",
+          "date": "Фоторепортаж: 2026"
+        },
+        {
+          "photo": "arena-2026-gallery-3",
+          "caption": "Фойе G-Drive Арены во время экскурсии",
+          "source": "https://www.abd-architects.ru/news/ekskursiya-po-g-drive-arene-v-omske",
+          "credit": "ABD architects",
+          "date": "Фоторепортаж: 2026"
+        }
+      ]
     },
     {
       "photo": "oil-2026",
@@ -135,7 +232,54 @@
       "source": "https://omskgazzeta.ru/rubrika/sport/streljali-gonjali-metali-v-omske-proshel-sportivnyj-festival-sostjazanija-hrabryh-na-kubok-mjera-goroda/",
       "credit": "Владимир Казионов / «Вечерний Омск»",
       "date": "Фоторепортаж: 14 марта 2026",
-      "subtitle": "Лёгкая атлетика и футбол · правый берег"
+      "subtitle": "Лёгкая атлетика и футбол · правый берег",
+      "gallery": [
+        {
+          "photo": "oil-2026-gallery-2",
+          "caption": "Спортивные площадки в манеже «Сибирский нефтяник»",
+          "source": "https://omskgazzeta.ru/rubrika/sport/streljali-gonjali-metali-v-omske-proshel-sportivnyj-festival-sostjazanija-hrabryh-na-kubok-mjera-goroda/",
+          "credit": "Владимир Казионов / «Вечерний Омск»",
+          "date": "Фоторепортаж: 14 марта 2026"
+        },
+        {
+          "photo": "oil-2026-gallery-3",
+          "caption": "Участники фестиваля в манеже «Сибирский нефтяник»",
+          "source": "https://omskgazzeta.ru/rubrika/sport/streljali-gonjali-metali-v-omske-proshel-sportivnyj-festival-sostjazanija-hrabryh-na-kubok-mjera-goroda/",
+          "credit": "Владимир Казионов / «Вечерний Омск»",
+          "date": "Фоторепортаж: 14 марта 2026"
+        }
+      ]
+    },
+    {
+      "photo": "academy-2026",
+      "name": "Хоккейная академия «Авангард»",
+      "category": "Хоккей · правый берег",
+      "address": "Проспект Мира, 1Б",
+      "coords": [
+        55.0189431,
+        73.3062198
+      ],
+      "description": "Ледовый комплекс для подготовки юных хоккеистов. Команда академии до 18 лет выиграла первенство России в сезоне 2025/26.",
+      "source": "https://academy.hawk.ru/",
+      "credit": "Хоккейная академия «Авангард»",
+      "date": "Публикация академии: май 2026",
+      "subtitle": "Хоккей · правый берег",
+      "gallery": [
+        {
+          "photo": "academy-2026-gallery-2",
+          "caption": "Панорама льда в хоккейной академии «Авангард»",
+          "source": "https://academy.hawk.ru/news/sohranili-samye-yarkie-igrovye-momenty/",
+          "credit": "Хоккейная академия «Авангард»",
+          "date": "Публикация · 23 сентября 2026"
+        },
+        {
+          "photo": "academy-2026-gallery-3",
+          "caption": "Хоккеисты академии на льду",
+          "source": "https://academy.hawk.ru/",
+          "credit": "Хоккейная академия «Авангард»",
+          "date": "Публикация академии · 2026"
+        }
+      ]
     },
     {
       "photo": "velodrome-2026",
@@ -150,7 +294,23 @@
       "source": "https://omskregion.info/news/171538-vitaliy_xotsenko_anonsiroval_provedenie_v_omske_sp/",
       "credit": "Пресс-служба губернатора и правительства Омской области / «Омскрегион»",
       "date": "Публикация: 10 июля 2026",
-      "subtitle": "Трековый велоспорт · правый берег"
+      "subtitle": "Трековый велоспорт · правый берег",
+      "gallery": [
+        {
+          "photo": "velodrome-2026-gallery-2",
+          "caption": "Велогонщик на полотне Омского велотрека",
+          "source": "https://omskregion.info/news/171538-vitaliy_xotsenko_anonsiroval_provedenie_v_omske_sp/",
+          "credit": "Пресс-служба губернатора и правительства Омской области / «Омскрегион»",
+          "date": "Публикация: 10 июля 2026"
+        },
+        {
+          "photo": "velodrome-2026-gallery-3",
+          "caption": "Панорама крытого Омского велотрека",
+          "source": "https://omskregion.info/news/171538-vitaliy_xotsenko_anonsiroval_provedenie_v_omske_sp/",
+          "credit": "Пресс-служба губернатора и правительства Омской области / «Омскрегион»",
+          "date": "Публикация: 10 июля 2026"
+        }
+      ]
     },
     {
       "photo": "blinov-2026",
@@ -165,7 +325,23 @@
       "source": "https://ngs55.ru/text/gorod/2026/08/23/76603286/",
       "credit": "NGS55.RU",
       "date": "Фоторепортаж: 23 августа 2026",
-      "subtitle": "Хоккей и волейбол · правый берег"
+      "subtitle": "Хоккей и волейбол · правый берег",
+      "gallery": [
+        {
+          "photo": "blinov-2026-gallery-2",
+          "caption": "СКК имени Блинова со стороны цветников",
+          "source": "https://ngs55.ru/text/gorod/2026/08/23/76603286/",
+          "credit": "NGS55.RU",
+          "date": "Фоторепортаж: 23 августа 2026"
+        },
+        {
+          "photo": "blinov-2026-gallery-3",
+          "caption": "Фасад комплекса со стороны площади",
+          "source": "https://ngs55.ru/text/gorod/2026/08/23/76603286/",
+          "credit": "NGS55.RU",
+          "date": "Фоторепортаж: 23 августа 2026"
+        }
+      ]
     },
     {
       "photo": "redstar-2026",
@@ -180,7 +356,23 @@
       "source": "https://www.fc-tyumen.ru/press-center/news/irtysh-omsk-tyumen-1-2",
       "credit": "ФК «Тюмень»",
       "date": "Матч: 10 октября 2026",
-      "subtitle": "Футбол · правый берег"
+      "subtitle": "Футбол · правый берег",
+      "gallery": [
+        {
+          "photo": "redstar-2026-gallery-2",
+          "caption": "Игровой эпизод в манеже «Красная Звезда»",
+          "source": "https://fcsib.ru/media/news/vazhnye-tri-ochka-v-omske/",
+          "credit": "ФК «Сибирь»",
+          "date": "Матч · 4 апреля 2026"
+        },
+        {
+          "photo": "redstar-2026-gallery-3",
+          "caption": "Игроки «Сибири» на матче с «Иртышом» в Омске",
+          "source": "https://fcsib.ru/upload/iblock/538/3ig7wni28q4pql5bp1lhqc2omojy3gqz.pdf#page=9",
+          "credit": "ФК «Сибирь»",
+          "date": "Матч · 4 апреля 2026"
+        }
+      ]
     }
   ]
 }

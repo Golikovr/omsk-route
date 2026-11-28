@@ -17,22 +17,88 @@ function updateList(){
  $('places').innerHTML=places.map((p,i)=>`<button class="stop ${state.selected===i?'selected':''}" data-stop="${i}" aria-label="${i+1}. ${escapeHtml(p.name)}" aria-pressed="${state.selected===i}"><span class="stop-number">${i+1}</span><img src="assets/${p.photo}.jpg" alt="" loading="lazy"><span class="stop-copy"><strong>${escapeHtml(p.name)}</strong><small>${escapeHtml(i===0?'Начало маршрута':state.routeData ? distanceText(state.routeData.legs[i-1].distance)+' от предыдущей точки':p.subtitle)}</small></span><span class="stop-arrow">↗</span></button>`).join('');
  $('places').querySelectorAll('[data-stop]').forEach(btn=>btn.addEventListener('click',()=>selectPlace(Number(btn.dataset.stop),true)));
 }
+function mountPhotoGallery(card, place) {
+ const photos = [place, ...(place.gallery ?? [])];
+ const gallery = card.querySelector('.photo-gallery');
+ const photo = gallery.querySelector('img');
+ const error = gallery.querySelector('.image-error');
+ const count = gallery.querySelector('.photo-count');
+ const credit = card.querySelector('.photo-credit a');
+ const date = card.querySelector('.photo-date');
+ let index = 0;
+ let startX = null;
+
+ function showPhoto() {
+  const frame = photos[index];
+  photo.hidden = false;
+  error.hidden = true;
+  photo.alt = frame.caption ?? place.name;
+  photo.src = `assets/${frame.photo}.jpg`;
+  count.textContent = `${index + 1} / ${photos.length}`;
+  credit.href = frame.source;
+  credit.textContent = `Фото: ${frame.credit} ↗`;
+  date.textContent = frame.date;
+ }
+
+ function move(direction) {
+  index = (index + direction + photos.length) % photos.length;
+  showPhoto();
+ }
+ gallery.querySelector('.photo-prev').addEventListener('click', () => move(-1));
+ gallery.querySelector('.photo-next').addEventListener('click', () => move(1));
+ gallery.addEventListener('keydown', event => {
+  const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key];
+  if (!direction) return;
+  event.preventDefault();
+  move(direction);
+ });
+ photo.addEventListener('pointerdown', event => {
+  if (event.pointerType === 'touch') startX = event.clientX;
+ });
+ photo.addEventListener('pointerup', event => {
+  if (startX === null) return;
+  const delta = event.clientX - startX;
+  startX = null;
+  if (Math.abs(delta) >= 40) move(delta < 0 ? 1 : -1);
+ });
+ photo.addEventListener('pointercancel', () => { startX = null; });
+ photo.addEventListener('error', () => {
+  photo.hidden = true;
+  error.hidden = false;
+ });
+ gallery.querySelector('.photo-controls').hidden = photos.length < 2;
+ showPhoto();
+}
+
 function selectPlace(i,pan=false){
  state.selected=i; const p=places[i];updateList();
  if(state.provider==='osm')state.markers.forEach((m,j)=>m.setIcon(markerIcon(j)));
- const card=$('card');card.innerHTML=`<img class="card-photo" src="assets/${p.photo}.jpg" alt="${escapeHtml(p.name)}"><button class="card-close" aria-label="Закрыть карточку">×</button><div class="photo-credit"><a href="${p.source}" target="_blank" rel="noopener">Фото: ${escapeHtml(p.credit)} ↗</a><br>${escapeHtml(p.date)}</div><div class="card-body"><div class="card-tag">МЕСТО ${String(i+1).padStart(2,'0')} / ${escapeHtml(p.category)}</div><h2>${escapeHtml(p.name)}</h2><p class="address">${escapeHtml(p.address)}</p><p class="description">${escapeHtml(p.description)}</p><div class="card-actions"><a href="${yandexUrl(i)}" target="_blank" rel="noopener">Сюда в Яндекс Картах ↗</a><button id="next-stop">${i===places.length-1?'К началу ↺':'Дальше →'}</button></div></div>`;card.hidden=false;
+ const card=$('card');card.innerHTML=`
+  <div class="photo-gallery" role="group" aria-label="Фотографии места">
+   <img class="card-photo" draggable="false" alt="">
+   <div class="card-photo image-error" hidden>Фото доступно по ссылке на источник</div>
+   <div class="photo-controls">
+    <button type="button" class="photo-prev" aria-label="Предыдущее фото">‹</button>
+    <span class="photo-count" aria-live="polite"></span>
+    <button type="button" class="photo-next" aria-label="Следующее фото">›</button>
+   </div>
+  </div>
+  <button class="card-close" aria-label="Закрыть карточку">×</button>
+  <div class="photo-credit"><a target="_blank" rel="noopener"></a><br><span class="photo-date"></span></div>
+  <div class="card-body"><div class="card-tag">МЕСТО ${String(i+1).padStart(2,'0')} / ${escapeHtml(p.category)}</div><h2>${escapeHtml(p.name)}</h2><p class="address">${escapeHtml(p.address)}</p><p class="description">${escapeHtml(p.description)}</p><div class="card-actions"><a href="${yandexUrl(i)}" target="_blank" rel="noopener">Сюда в Яндекс Картах ↗</a><button id="next-stop">${i===places.length-1?'К началу ↺':'Дальше →'}</button></div></div>`;card.hidden=false;
+ mountPhotoGallery(card, p);
  card.querySelector('.card-close').addEventListener('click',closeCard);$('next-stop').addEventListener('click',()=>selectPlace((i+1)%places.length,true));
- card.querySelector('img').addEventListener('error',e=>{e.target.style.display='none';const note=document.createElement('div');note.className='image-error';note.textContent='Фото доступно по ссылке на источник';card.prepend(note);});
  if(pan && state.map){if(state.provider==='osm'){const target=state.map.project(p.coords,Math.max(state.map.getZoom(),14));if(innerWidth>1000)target.x+=120;state.map.setView(state.map.unproject(target,Math.max(state.map.getZoom(),14)),Math.max(state.map.getZoom(),14));}else state.map.setCenter(p.coords,15);if(innerWidth<=700)document.querySelector('.map-section').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
 }
 function closeCard(){state.selected=null;$('card').hidden=true;updateList();if(state.provider==='osm')state.markers.forEach((m,i)=>m.setIcon(markerIcon(i)));}
 function fit(){closeCard();if(!state.map)return;if(state.provider==='osm')state.map.fitBounds(state.routeLayer ? state.routeLayer.getBounds() : L.latLngBounds(places.map(p=>p.coords)),{padding:[48,60]});else state.map.setBounds(state.routeLayer.getBounds(),{checkZoomRange:true,zoomMargin:55});}
 async function loadRoute(){
  const request=++state.request; const mode=state.mode;
- $('yandex-route').href=yandexUrl();$('map-title').textContent=mode==='walking'?'ПЕШИЙ МАРШРУТ':'ВЕЛОСИПЕДНЫЙ МАРШРУТ';
+ $('map-title').textContent=mode==='walking'?'ПЕШИЙ МАРШРУТ':'ВЕЛОСИПЕДНЫЙ МАРШРУТ';
  for(const name of ['walking','cycling']){$(name).classList.toggle('active',mode===name);$(name).setAttribute('aria-pressed',String(mode===name));}
  state.routeData = null;
  places = routes[mode];
+ $('yandex-route').href=yandexUrl();
  closeCard();
  $('route-intro').textContent = routeCopy[mode];
  $('stop-count').textContent = places.length;
@@ -45,7 +111,7 @@ async function loadRoute(){
  $('distance').textContent='—';$('duration').textContent='—';updateList();
  if(state.routeLayer){state.map.removeLayer(state.routeLayer);state.routeLayer=null;}
  try{
-  const response=await fetch(`route-${mode}.json?v=2026-11`);if(!response.ok)throw Error('route');const route=await response.json();if(request!==state.request)return;
+  const response=await fetch(`route-${mode}.json?v=2026-11-gallery`);if(!response.ok)throw Error('route');const route=await response.json();if(request!==state.request)return;
   state.routeData=route;
   state.routeLayer=L.geoJSON(route.geometry,{style:{color:mode==='walking'?'#b45232':'#2e665b',weight:5,opacity:.9,lineCap:'round',lineJoin:'round'}}).addTo(state.map);
   state.markers.forEach(m=>m.setZIndexOffset(100));$('distance').textContent=distanceText(route.distance);$('duration').textContent=durationText(route.duration);updateList();status('');if(state.selected===null)fit();
@@ -81,7 +147,7 @@ function initOsm(){
 }
 async function init(){
  try {
-  const response = await fetch('places.json?v=2026-11');
+  const response = await fetch('places.json?v=2026-11-gallery');
   if (!response.ok) throw new Error('Unable to load stops');
   routes = await response.json();
  } catch {
